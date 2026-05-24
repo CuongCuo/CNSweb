@@ -1,0 +1,24 @@
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# MS Office Temporary Files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
